@@ -1,72 +1,70 @@
-// ===== Shared config — edit contact details here once, they update on every page =====
+// ===== Shared configuration & progressive enhancement for Stazy Concept =====
 const STAZY = {
-  phones: ["+2348026266300", "+2348031813348"],
-  whatsapp: "2348026266300", // number used for WhatsApp chat + form submissions
-  emails: ["stazyevent@gmail.com", "stazyconcept@gmail.com"],
-  location: "Lagos, Nigeria",
-  socials: { instagram: "#", facebook: "#", tiktok: "#" } // paste your profile links here
+  brandName: "Stazy Concept",
+  founded: "November 1, 2012",
+  domain: "https://stazyevents.dpdns.org",
+  phones: ["+2348031813348", "+2348026266300"],
+  whatsapp: "2348031813348", // Primary WhatsApp & business line
+  emails: ["stazyconcept@gmail.com", "stazyevent@gmail.com"],
+  address: "Ketu, Lagos, Nigeria",
+  serviceArea: "Lagos, Nationwide & Global Destinations",
+  // Replace with exact profile URLs when ready
+  socials: {
+    instagram: "https://www.instagram.com/",
+    tiktok: "https://www.tiktok.com/",
+    facebook: "https://www.facebook.com/"
+  }
 };
 
-const page = location.pathname.split("/").pop() || "index.html";
-const link = (href, label) =>
-  `<a href="${href}" class="nav-link ${page === href || (page === "" && href === "index.html") ? "text-gold" : "text-white/80"} hover:text-gold transition">${label}</a>`;
+// Mobile menu toggle
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+if (menuBtn && mobileMenu) {
+  menuBtn.addEventListener("click", () => {
+    const isHidden = mobileMenu.classList.toggle("hidden");
+    menuBtn.setAttribute("aria-expanded", String(!isHidden));
+  });
+}
 
-document.getElementById("site-header").innerHTML = `
-<nav class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-navy/70 border-b border-white/10">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-    <a href="index.html" class="font-display text-xl tracking-[0.2em] text-white">STAZY <span class="text-gold">EVENTS</span></a>
-    <div class="hidden md:flex items-center gap-8 text-sm">
-      ${link("index.html", "Home")}${link("gallery.html", "Our Work")}${link("contact.html", "Contact")}
-      <a href="contact.html#book" class="bg-gold text-navy font-semibold px-5 py-2 rounded-full hover:bg-white transition">Book a Consultation</a>
-    </div>
-    <button id="menuBtn" class="md:hidden text-white text-2xl" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
-  </div>
-  <div id="mobileMenu" class="hidden md:hidden bg-navy/95 px-4 pb-6 flex flex-col gap-4 text-base">
-    ${link("index.html", "Home")}${link("gallery.html", "Our Work")}${link("contact.html", "Contact")}
-    <a href="contact.html#book" class="bg-gold text-navy font-semibold px-5 py-3 rounded-full text-center">Book a Consultation</a>
-  </div>
-</nav>`;
+// Progressive reveal animation (only when JS runs & user allows motion)
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (!prefersReducedMotion && "IntersectionObserver" in window) {
+  document.documentElement.classList.add("reveal-ready");
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          revealObserver.unobserve(entry.target);
+        }
+      }
+    },
+    { threshold: 0.08 }
+  );
+  document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+}
 
-document.getElementById("menuBtn").onclick = () =>
-  document.getElementById("mobileMenu").classList.toggle("hidden");
+// Light-dismiss fallback for browsers without native <dialog closedby="any"> (e.g. Safari)
+function enableDialogLightDismiss(dialog) {
+  if (!dialog || "closedBy" in HTMLDialogElement.prototype) return;
+  const isOutside = (event) => {
+    const rect = dialog.getBoundingClientRect();
+    return (
+      event.clientX < rect.left ||
+      event.clientX > rect.right ||
+      event.clientY < rect.top ||
+      event.clientY > rect.bottom
+    );
+  };
+  let pressedOutside = false;
+  dialog.addEventListener("pointerdown", (event) => {
+    pressedOutside = isOutside(event);
+  });
+  dialog.addEventListener("pointerup", (event) => {
+    if (pressedOutside && isOutside(event)) {
+      dialog.close();
+    }
+  });
+}
 
-document.getElementById("site-footer").innerHTML = `
-<footer class="bg-navy text-white/70 pt-16 pb-8">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid gap-10 md:grid-cols-3">
-    <div>
-      <p class="font-display text-2xl tracking-[0.2em] text-white">STAZY <span class="text-gold">EVENTS</span></p>
-      <p class="mt-4 text-sm leading-relaxed">A division of Stazy Concept. Event decoration, weddings, surprises, special effects, rentals and corporate events in Lagos and beyond.</p>
-    </div>
-    <div>
-      <p class="text-gold uppercase tracking-widest text-xs mb-4">Quick Links</p>
-      <ul class="space-y-2 text-sm">
-        <li><a href="index.html" class="hover:text-gold">Home</a></li>
-        <li><a href="index.html#services" class="hover:text-gold">Services</a></li>
-        <li><a href="gallery.html" class="hover:text-gold">Our Work</a></li>
-        <li><a href="contact.html" class="hover:text-gold">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="text-gold uppercase tracking-widest text-xs mb-4">Reach Us</p>
-      <ul class="space-y-2 text-sm">
-        ${STAZY.phones.map(p => `<li><a href="tel:${p}" class="hover:text-gold"><i class="fa-solid fa-phone mr-2 text-gold"></i>${p}</a></li>`).join("")}
-        ${STAZY.emails.map(e => `<li><a href="mailto:${e}" class="hover:text-gold break-all"><i class="fa-solid fa-envelope mr-2 text-gold"></i>${e}</a></li>`).join("")}
-        <li><i class="fa-solid fa-location-dot mr-2 text-gold"></i>${STAZY.location}</li>
-      </ul>
-      <div class="flex gap-4 mt-5 text-xl">
-        <a href="${STAZY.socials.instagram}" aria-label="Instagram" class="hover:text-gold"><i class="fa-brands fa-instagram"></i></a>
-        <a href="${STAZY.socials.facebook}" aria-label="Facebook" class="hover:text-gold"><i class="fa-brands fa-facebook"></i></a>
-        <a href="${STAZY.socials.tiktok}" aria-label="TikTok" class="hover:text-gold"><i class="fa-brands fa-tiktok"></i></a>
-        <a href="https://wa.me/${STAZY.whatsapp}" aria-label="WhatsApp" class="hover:text-gold"><i class="fa-brands fa-whatsapp"></i></a>
-      </div>
-    </div>
-  </div>
-  <p class="text-center text-xs mt-12 border-t border-white/10 pt-6">© 2026 Stazy Events | Stazy Concept. All Rights Reserved.</p>
-</footer>
-<a href="https://wa.me/${STAZY.whatsapp}?text=${encodeURIComponent("Hello Stazy Events, I'd like to make an enquiry.")}" target="_blank" rel="noopener"
-   class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white text-3xl flex items-center justify-center shadow-lg hover:scale-110 transition" aria-label="Chat on WhatsApp">
-  <i class="fa-brands fa-whatsapp"></i></a>`;
-
-// Fade-in on scroll
-const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add("in")), { threshold: 0.12 });
-document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+document.querySelectorAll('dialog[closedby="any"]').forEach(enableDialogLightDismiss);

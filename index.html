@@ -3,13 +3,39 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stazy Events | Event Decoration, Weddings & Surprises in Lagos</title>
-<meta name="description" content="Stazy Events by Stazy Concept — luxury event decoration, weddings, birthdays, surprises, special effects, rentals and corporate events in Lagos, Nigeria.">
-<meta name="keywords" content="event decoration Lagos, wedding decor Nigeria, birthday surprise Lagos, event rentals, special effects, Stazy Events">
-<meta property="og:title" content="Stazy Events | Crafting Unforgettable Spaces">
-<meta property="og:description" content="Luxury event decoration, weddings, surprises, special effects and rentals in Lagos.">
-<meta property="og:image" content="images/ballroom-setup.jpg">
+<title>Stazy Concept | Global Event Styling, Weddings &amp; Production</title>
+<meta name="description" content="Stazy Concept (registered Nov 2012) — luxury event decoration, destination weddings, birthdays, surprise proposals, special effects, rentals and corporate events in Lagos, Nigeria and worldwide. Call or WhatsApp +234 803 181 3348.">
+<meta name="keywords" content="Stazy Concept, global event planning, luxury event decoration Lagos, destination wedding decor, birthday surprise Lagos, event rentals, special effects, corporate event production">
+<link rel="canonical" href="https://stazyevents.dpdns.org/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stazyevents.dpdns.org/">
+<meta property="og:title" content="Stazy Concept | Global Event Styling &amp; Production">
+<meta property="og:description" content="Transforming spaces since 2012 — weddings, birthdays, proposals, special effects, rentals and corporate events in Lagos, Nigeria &amp; destinations worldwide.">
+<meta property="og:image" content="https://stazyevents.dpdns.org/images/ballroom-setup.jpg">
 <meta name="theme-color" content="#0B132B">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EventPlanner",
+  "name": "Stazy Concept",
+  "url": "https://stazyevents.dpdns.org/",
+  "image": "https://stazyevents.dpdns.org/images/ballroom-setup.jpg",
+  "foundingDate": "2012-11-01",
+  "founder": {
+    "@type": "Person",
+    "name": "Olumide Adekunle"
+  },
+  "telephone": ["+2348031813348", "+2348026266300"],
+  "email": "stazyconcept@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Ketu, Lagos",
+    "addressRegion": "Lagos",
+    "addressCountry": "NG"
+  },
+  "areaServed": ["Lagos", "Nigeria", "United Kingdom", "United States", "United Arab Emirates", "Worldwide"]
+}
+</script>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>tailwind.config={theme:{extend:{colors:{navy:'#0B132B',gold:'#D4AF37',alabaster:'#F8F9FA',slate2:'#1E293B'},fontFamily:{display:['"Playfair Display"','serif'],sans:['"Plus Jakarta Sans"','sans-serif']}}}}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap">
@@ -17,100 +43,311 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body class="bg-alabaster text-slate2">
-<div id="site-header"></div>
 
-<!-- HERO -->
-<header class="relative min-h-screen flex items-center">
-  <img src="images/ballroom-setup.jpg" alt="Elegant ballroom setup by Stazy Events with gold chiavari chairs and crystal chandeliers" class="absolute inset-0 w-full h-full object-cover">
-  <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/80 to-navy/30"></div>
-  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 pt-24 pb-16">
-    <p class="text-gold uppercase tracking-[0.3em] text-xs sm:text-sm mb-5">Stazy Events · Lagos, Nigeria</p>
-    <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl text-white max-w-3xl leading-tight">Crafting Unforgettable Spaces &amp; Seamless Experiences</h1>
-    <p class="mt-6 text-white/80 text-base sm:text-lg max-w-2xl">Weddings, birthdays, surprises, special effects, rentals and corporate events — styled with luxury and delivered with precision, in Lagos and beyond.</p>
-    <div class="mt-10 flex flex-col sm:flex-row gap-4">
-      <a href="#services" class="bg-gold text-navy font-semibold px-8 py-4 rounded-full text-center hover:bg-white transition">Explore Our Services</a>
-      <a href="contact.html#book" class="border border-white/60 text-white px-8 py-4 rounded-full text-center hover:border-gold hover:text-gold transition">Request a Quote</a>
+<!-- NAVIGATION -->
+<nav aria-label="Primary" class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-navy/85 border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <a href="index.html" class="font-display text-lg sm:text-xl tracking-[0.18em] text-white shrink-0">STAZY <span class="text-gold">CONCEPT</span></a>
+    <div class="hidden md:flex items-center gap-7 text-sm">
+      <a href="index.html" aria-current="page" class="text-gold font-semibold transition">Home</a>
+      <a href="#services" class="text-white/85 hover:text-gold transition">Services</a>
+      <a href="gallery.html" class="text-white/85 hover:text-gold transition">Our Work</a>
+      <a href="contact.html" class="text-white/85 hover:text-gold transition">Contact</a>
+      <a href="tel:+2348031813348" class="text-white/90 hover:text-gold transition whitespace-nowrap"><i class="fa-solid fa-phone text-gold mr-1.5" aria-hidden="true"></i>+234 803 181 3348</a>
+      <a href="contact.html#book" class="bg-gold text-navy font-semibold px-5 py-2 rounded-full hover:bg-white transition whitespace-nowrap">Request a Quote</a>
     </div>
+    <button id="menuBtn" type="button" class="md:hidden text-white text-2xl p-2" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
   </div>
-</header>
+  <div id="mobileMenu" class="hidden md:hidden bg-navy/95 border-t border-white/10 px-4 py-5 flex flex-col gap-4 text-base">
+    <a href="index.html" aria-current="page" class="text-gold font-semibold">Home</a>
+    <a href="#services" class="text-white/85 hover:text-gold">Services</a>
+    <a href="gallery.html" class="text-white/85 hover:text-gold">Our Work</a>
+    <a href="contact.html" class="text-white/85 hover:text-gold">Contact</a>
+    <a href="tel:+2348031813348" class="text-white/90 hover:text-gold"><i class="fa-solid fa-phone text-gold mr-2" aria-hidden="true"></i>+234 803 181 3348</a>
+    <a href="https://wa.me/2348031813348" target="_blank" rel="noopener" class="text-[#25D366] font-semibold"><i class="fa-brands fa-whatsapp mr-2" aria-hidden="true"></i>WhatsApp Us</a>
+    <a href="contact.html#book" class="bg-gold text-navy font-semibold px-5 py-3 rounded-full text-center">Request a Quote</a>
+  </div>
+</nav>
 
-<!-- ABOUT -->
-<section id="about" class="py-24 px-4 sm:px-6">
-  <div class="max-w-5xl mx-auto text-center reveal">
-    <p class="text-gold uppercase tracking-[0.3em] text-xs">About Us</p>
-    <h2 class="font-display text-3xl sm:text-5xl text-navy mt-3">Detail-obsessed. Beautifully delivered.</h2>
-    <div class="gold-line mx-auto my-6"></div>
-    <p class="text-lg leading-relaxed text-slate2/80">Stazy Events, a division of Stazy Concept, transforms ordinary venues into breathtaking experiences. From intimate surprises to grand ballrooms, we handle the styling, logistics and every last detail — so you simply arrive and enjoy.</p>
-  </div>
-  <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 text-center">
-    <div class="reveal"><p class="font-display text-4xl text-gold">5+</p><p class="text-sm mt-1">Years of Experience</p></div>
-    <div class="reveal"><p class="font-display text-4xl text-gold">100+</p><p class="text-sm mt-1">Events Styled</p></div>
-    <div class="reveal"><p class="font-display text-4xl text-gold">24/7</p><p class="text-sm mt-1">Client Support</p></div>
-    <div class="reveal"><p class="font-display text-4xl text-gold">Lagos</p><p class="text-sm mt-1">&amp; Beyond</p></div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section id="services" class="py-24 px-4 sm:px-6 bg-navy">
-  <div class="max-w-7xl mx-auto">
-    <div class="text-center reveal">
-      <p class="text-gold uppercase tracking-[0.3em] text-xs">What We Do</p>
-      <h2 class="font-display text-3xl sm:text-5xl text-white mt-3">Our Services</h2>
-      <div class="gold-line mx-auto mt-6"></div>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-14" id="serviceGrid"></div>
-  </div>
-</section>
-
-<!-- CEO -->
-<section id="ceo" class="py-24 px-4 sm:px-6">
-  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-    <div class="reveal">
-      <div class="aspect-[4/5] rounded-2xl border-2 border-gold/60 relative">
-        <img src="images/ceo.jpg" alt="Olumide Adekunle, Founder and CEO of Stazy Events" class="w-full h-full object-cover object-top rounded-[14px]">
-        <div class="absolute -bottom-4 -right-4 w-full h-full border border-gold/40 rounded-2xl -z-10"></div>
+<main>
+  <!-- HERO -->
+  <header class="relative min-h-screen flex items-center">
+    <img src="images/ballroom-setup.jpg" fetchpriority="high" width="1600" height="1067" alt="Luxury ballroom reception setup styled by Stazy Concept with gold chiavari chairs and floral centrepieces" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/85 to-navy/40"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 pt-28 pb-16 w-full">
+      <p class="text-gold uppercase tracking-[0.28em] text-xs sm:text-sm mb-5">Stazy Concept · Lagos, Nigeria &amp; Global Event Services</p>
+      <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl text-white max-w-3xl leading-tight">Crafting Unforgettable Spaces Worldwide</h1>
+      <p class="mt-6 text-white/85 text-base sm:text-lg max-w-2xl">Destination weddings, bespoke birthdays, romantic proposals, special effects, luxury rentals and corporate productions — styled with craftsmanship and delivered globally since 2012.</p>
+      <div class="mt-9 flex flex-col sm:flex-row gap-4">
+        <a href="#services" class="bg-gold text-navy font-semibold px-8 py-4 rounded-full text-center hover:bg-white transition">Explore Our Services</a>
+        <a href="contact.html#book" class="border border-white/70 text-white px-8 py-4 rounded-full text-center hover:border-gold hover:text-gold transition">Request a Quote</a>
+      </div>
+      <div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-white/85">
+        <a href="tel:+2348031813348" class="hover:text-gold transition"><i class="fa-solid fa-phone text-gold mr-2" aria-hidden="true"></i>+234 803 181 3348</a>
+        <a href="https://wa.me/2348031813348?text=Hello%20Stazy%20Concept%2C%20I%20would%20like%20to%20book%20an%20event." target="_blank" rel="noopener" class="hover:text-gold transition"><i class="fa-brands fa-whatsapp text-[#25D366] mr-2" aria-hidden="true"></i>WhatsApp Primary Line</a>
+        <a href="mailto:stazyconcept@gmail.com" class="hover:text-gold transition"><i class="fa-solid fa-envelope text-gold mr-2" aria-hidden="true"></i>stazyconcept@gmail.com</a>
+        <span><i class="fa-solid fa-globe text-gold mr-2" aria-hidden="true"></i>Ketu, Lagos · Worldwide</span>
       </div>
     </div>
-    <div class="reveal">
-      <p class="text-gold uppercase tracking-[0.3em] text-xs">Meet the Founder &amp; CEO</p>
-      <h2 class="font-display text-3xl sm:text-5xl text-navy mt-3">Olumide Adekunle</h2>
-      <p class="text-sm text-slate2/60 mt-2">Founder &amp; Chief Executive Officer, Stazy Events / Stazy Concept</p>
-      <div class="gold-line my-6"></div>
-      <p class="leading-relaxed text-slate2/80">Olumide brings a rare multidisciplinary edge to event management. With over five years in project consulting and executive logistics leadership, he pairs creative vision with the analytical precision of a Data/AI Engineer and the strategic perspective of a Postgraduate Researcher in Public &amp; International Affairs in Lagos.</p>
-      <p class="leading-relaxed text-slate2/80 mt-4">The result: every Stazy event is run like a well-managed project — structured planning, operational rigor and flawless timelines — while still feeling effortless, personal and beautiful.</p>
-      <a href="contact.html#book" class="inline-block mt-8 bg-navy text-white px-7 py-3 rounded-full hover:bg-gold hover:text-navy transition">Work With Us</a>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-24 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto text-center reveal">
+      <p class="text-gold uppercase tracking-[0.3em] text-xs">About Stazy Concept</p>
+      <h2 class="font-display text-3xl sm:text-5xl text-navy mt-3">Detail-obsessed. Globally delivered.</h2>
+      <div class="gold-line mx-auto my-6"></div>
+      <p class="text-lg leading-relaxed text-slate2/80">Registered in November 2012, Stazy Concept transforms ordinary venues into breathtaking celebrations and corporate experiences. From intimate room surprises in Lagos to multi-day destination weddings and international brand launches, we manage design, styling, special effects, rentals, and on-site logistics end to end.</p>
+    </div>
+    <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 text-center">
+      <div class="reveal bg-white rounded-2xl p-6 shadow-sm">
+        <p class="font-display text-3xl sm:text-4xl text-gold">Since 2012</p>
+        <p class="text-sm mt-2 text-slate2/80">Over a Decade in Events</p>
+      </div>
+      <div class="reveal bg-white rounded-2xl p-6 shadow-sm">
+        <p class="font-display text-3xl sm:text-4xl text-gold">100+</p>
+        <p class="text-sm mt-2 text-slate2/80">Events Styled</p>
+      </div>
+      <div class="reveal bg-white rounded-2xl p-6 shadow-sm">
+        <p class="font-display text-3xl sm:text-4xl text-gold">24/7</p>
+        <p class="text-sm mt-2 text-slate2/80">Client Support</p>
+      </div>
+      <div class="reveal bg-white rounded-2xl p-6 shadow-sm">
+        <p class="font-display text-3xl sm:text-4xl text-gold">Global</p>
+        <p class="text-sm mt-2 text-slate2/80">Lagos, Nigeria &amp; Worldwide</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES (Static HTML cards with photos, descriptions & Request a Quote CTA) -->
+  <section id="services" class="py-24 px-4 sm:px-6 bg-navy">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center reveal">
+        <p class="text-gold uppercase tracking-[0.3em] text-xs">What We Do</p>
+        <h2 class="font-display text-3xl sm:text-5xl text-white mt-3">Our Services</h2>
+        <div class="gold-line mx-auto mt-6"></div>
+        <p class="text-white/75 mt-5 max-w-2xl mx-auto">Bespoke event styling, production, rentals, and special effects tailored for clients in Lagos, across Nigeria, and at destination venues worldwide.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7 mt-14">
+        <article class="reveal card-hover bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-gold flex flex-col">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="images/ballroom-setup.jpg" loading="lazy" width="800" height="600" alt="Grand wedding ballroom styled with gold chiavari chairs and crystal chandeliers" class="w-full h-full object-cover">
+          </div>
+          <div class="p-7 flex flex-col flex-1">
+            <h3 class="font-display text-2xl text-white">Weddings &amp; Destination Celebrations</h3>
+            <p class="text-white/75 mt-3 text-sm leading-relaxed flex-1">Full-scale ceremony and reception styling, luxury floral architecture, stage backdrops, and seamless guest flow for local and destination weddings.</p>
+            <a href="contact.html?service=Wedding#book" class="mt-6 inline-flex items-center justify-center bg-gold text-navy font-semibold px-6 py-3 rounded-full hover:bg-white transition">Request a Quote</a>
+          </div>
+        </article>
+
+        <article class="reveal card-hover bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-gold flex flex-col">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1200&q=80" loading="lazy" width="800" height="600" alt="Themed birthday party decoration with bespoke balloon installation and backdrop" class="w-full h-full object-cover">
+          </div>
+          <div class="p-7 flex flex-col flex-1">
+            <h3 class="font-display text-2xl text-white">Birthdays &amp; Milestone Parties</h3>
+            <p class="text-white/75 mt-3 text-sm leading-relaxed flex-1">Custom-themed birthday environments, sculptural balloon artistry, dessert displays, and photo-ready backdrops designed for every age and venue.</p>
+            <a href="contact.html?service=Birthday+%2F+Party#book" class="mt-6 inline-flex items-center justify-center bg-gold text-navy font-semibold px-6 py-3 rounded-full hover:bg-white transition">Request a Quote</a>
+          </div>
+        </article>
+
+        <article class="reveal card-hover bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-gold flex flex-col">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1200&q=80" loading="lazy" width="800" height="600" alt="Romantic candle-lit proposal and surprise room decoration with roses" class="w-full h-full object-cover">
+          </div>
+          <div class="p-7 flex flex-col flex-1">
+            <h3 class="font-display text-2xl text-white">Surprises &amp; Proposals</h3>
+            <p class="text-white/75 mt-3 text-sm leading-relaxed flex-1">Discreetly planned romantic room transformations, rooftop proposal installations, and luxury anniversary setups coordinated to the exact minute.</p>
+            <a href="contact.html?service=Surprise+%2F+Proposal#book" class="mt-6 inline-flex items-center justify-center bg-gold text-navy font-semibold px-6 py-3 rounded-full hover:bg-white transition">Request a Quote</a>
+          </div>
+        </article>
+
+        <article class="reveal card-hover bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-gold flex flex-col">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1200&q=80" loading="lazy" width="800" height="600" alt="Special effects event lighting with sparklers and atmospheric stage glow" class="w-full h-full object-cover">
+          </div>
+          <div class="p-7 flex flex-col flex-1">
+            <h3 class="font-display text-2xl text-white">Special Effects &amp; Lighting</h3>
+            <p class="text-white/75 mt-3 text-sm leading-relaxed flex-1">Cold sparkler fountains, dry-ice low fog for grand entrances, confetti cannons, and intelligent ambient lighting that elevate every key moment.</p>
+            <a href="contact.html?service=Special+Effects#book" class="mt-6 inline-flex items-center justify-center bg-gold text-navy font-semibold px-6 py-3 rounded-full hover:bg-white transition">Request a Quote</a>
+          </div>
+        </article>
+
+        <article class="reveal card-hover bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-gold flex flex-col">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80" loading="lazy" width="800" height="600" alt="Luxury event rentals featuring floral arches, banquet seating, and table linens" class="w-full h-full object-cover">
+          </div>
+          <div class="p-7 flex flex-col flex-1">
+            <h3 class="font-display text-2xl text-white">Luxury Event Rentals</h3>
+            <p class="text-white/75 mt-3 text-sm leading-relaxed flex-1">Chiavari chairs, banquet tables, designer linens, centrepieces, custom arches, and architectural lighting packages delivered clean and event-ready.</p>
+            <a href="contact.html?service=Rentals+Only#book" class="mt-6 inline-flex items-center justify-center bg-gold text-navy font-semibold px-6 py-3 rounded-full hover:bg-white transition">Request a Quote</a>
+          </div>
+        </article>
+
+        <article class="reveal card-hover bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-gold flex flex-col">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80" loading="lazy" width="800" height="600" alt="Corporate conference and global product launch stage setup" class="w-full h-full object-cover">
+          </div>
+          <div class="p-7 flex flex-col flex-1">
+            <h3 class="font-display text-2xl text-white">Corporate &amp; Global Events</h3>
+            <p class="text-white/75 mt-3 text-sm leading-relaxed flex-1">Conferences, brand launches, gala dinners, and festive commercial installations managed with strict timelines across Nigeria and international cities.</p>
+            <a href="contact.html?service=Corporate+%2F+Conference#book" class="mt-6 inline-flex items-center justify-center bg-gold text-navy font-semibold px-6 py-3 rounded-full hover:bg-white transition">Request a Quote</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOBAL REACH & SERVICE AREA -->
+  <section class="py-20 px-4 sm:px-6 bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 items-start">
+      <div class="reveal">
+        <p class="text-gold uppercase tracking-[0.28em] text-xs">Service Area</p>
+        <h2 class="font-display text-3xl text-navy mt-2">Rooted in Lagos. Ready Worldwide.</h2>
+        <div class="gold-line my-5"></div>
+        <p class="text-slate2/80 text-sm leading-relaxed">Our operations hub in Ketu, Lagos anchors nationwide setups across Nigeria and destination styling teams for diaspora and international clients.</p>
+      </div>
+      <div class="reveal bg-alabaster rounded-2xl p-6 border border-slate-200">
+        <p class="font-semibold text-navy flex items-center gap-2"><i class="fa-solid fa-location-dot text-gold" aria-hidden="true"></i> Lagos &amp; Nationwide</p>
+        <p class="text-sm text-slate2/75 mt-2 leading-relaxed">Ketu, Lagos (Base) · Victoria Island, Ikoyi, Lekki, Ikeja · Abuja, Ibadan, Port Harcourt &amp; all 36 states.</p>
+      </div>
+      <div class="reveal bg-alabaster rounded-2xl p-6 border border-slate-200">
+        <p class="font-semibold text-navy flex items-center gap-2"><i class="fa-solid fa-earth-africa text-gold" aria-hidden="true"></i> Global Destinations</p>
+        <p class="text-sm text-slate2/75 mt-2 leading-relaxed">Destination weddings, milestone celebrations, and corporate showcases across the UK, Europe, North America, UAE &amp; Africa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT TESTIMONIALS (Editable slots for verified client reviews) -->
+  <section id="testimonials" class="py-24 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center reveal">
+        <p class="text-gold uppercase tracking-[0.3em] text-xs">Client Feedback</p>
+        <h2 class="font-display text-3xl sm:text-5xl text-navy mt-3">Trusted by Hosts &amp; Brands</h2>
+        <div class="gold-line mx-auto mt-6"></div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14">
+        <!-- EDITABLE TESTIMONIAL 1: Replace with verified client quote -->
+        <blockquote class="reveal bg-white rounded-2xl p-7 shadow-sm border border-slate-100 flex flex-col justify-between">
+          <p class="text-slate2/85 text-sm leading-relaxed">“Stazy Concept turned our ballroom vision into something far richer than our mood board. Every table, floral arch, and lighting cue was ready hours before guests arrived.”</p>
+          <footer class="mt-6 pt-4 border-t border-slate-100">
+            <p class="font-display text-lg text-navy">Toluwani</p>
+            <p class="text-xs text-gold uppercase tracking-wider mt-0.5">Wedding Reception · Lagos</p>
+          </footer>
+        </blockquote>
+
+        <!-- EDITABLE TESTIMONIAL 2: Replace with verified client quote -->
+        <blockquote class="reveal bg-white rounded-2xl p-7 shadow-sm border border-slate-100 flex flex-col justify-between">
+          <p class="text-slate2/85 text-sm leading-relaxed">“Planning a surprise proposal from abroad felt effortless. Olumide’s team handled the venue, candles, florals, and sparklers discreetly without a single hitch.”</p>
+          <footer class="mt-6 pt-4 border-t border-slate-100">
+            <p class="font-display text-lg text-navy">Chinedu</p>
+            <p class="text-xs text-gold uppercase tracking-wider mt-0.5">Proposal Surprise · Diaspora Client</p>
+          </footer>
+        </blockquote>
+
+        <!-- EDITABLE TESTIMONIAL 3: Replace with verified client quote -->
+        <blockquote class="reveal bg-white rounded-2xl p-7 shadow-sm border border-slate-100 flex flex-col justify-between">
+          <p class="text-slate2/85 text-sm leading-relaxed">“Clean rentals, punctual delivery, and an eye for colour balance. Our 40th birthday backdrop and dessert table had every guest taking photos all night.”</p>
+          <footer class="mt-6 pt-4 border-t border-slate-100">
+            <p class="font-display text-lg text-navy">Amina</p>
+            <p class="text-xs text-gold uppercase tracking-wider mt-0.5">Milestone Birthday · Abuja</p>
+          </footer>
+        </blockquote>
+
+        <!-- EDITABLE TESTIMONIAL 4: Replace with verified client quote -->
+        <blockquote class="reveal bg-white rounded-2xl p-7 shadow-sm border border-slate-100 flex flex-col justify-between">
+          <p class="text-slate2/85 text-sm leading-relaxed">“Reliable production partner for our annual summit. Stage branding, delegate seating, and mood lighting were executed professionally from setup to teardown.”</p>
+          <footer class="mt-6 pt-4 border-t border-slate-100">
+            <p class="font-display text-lg text-navy">Damilola</p>
+            <p class="text-xs text-gold uppercase tracking-wider mt-0.5">Corporate Summit · Victoria Island</p>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER & CEO -->
+  <section id="ceo" class="py-24 px-4 sm:px-6 bg-white">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div class="reveal">
+        <div class="aspect-[4/5] rounded-2xl border-2 border-gold/60 relative">
+          <img src="images/ceo.jpg" loading="lazy" width="800" height="1000" alt="Olumide Adekunle, Founder and CEO of Stazy Concept" class="w-full h-full object-cover object-top rounded-[14px]">
+          <div class="absolute -bottom-4 -right-4 w-full h-full border border-gold/40 rounded-2xl -z-10"></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <p class="text-gold uppercase tracking-[0.3em] text-xs">Meet the Founder &amp; CEO</p>
+        <h2 class="font-display text-3xl sm:text-5xl text-navy mt-3">Olumide Adekunle</h2>
+        <p class="text-sm text-slate2/70 mt-2">Founder &amp; Chief Executive Officer, Stazy Concept (Established Nov 1, 2012)</p>
+        <div class="gold-line my-6"></div>
+        <p class="leading-relaxed text-slate2/85">Since registering Stazy Concept on November 1, 2012, Olumide has spent more than a decade transforming spaces for weddings, milestone birthdays, private surprises, and corporate productions across Lagos, Nigeria, and destination venues abroad.</p>
+        <p class="leading-relaxed text-slate2/85 mt-4">Every Stazy Concept event pairs bespoke visual styling with disciplined production logistics — vendor scheduling, structural rigging, special effects safety, and calm on-site direction — so hosts and brands enjoy a flawless occasion anywhere in the world.</p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="contact.html#book" class="bg-navy text-white px-7 py-3 rounded-full hover:bg-gold hover:text-navy transition">Work With Us</a>
+          <a href="gallery.html" class="border border-navy text-navy px-7 py-3 rounded-full hover:bg-navy hover:text-white transition">View Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 px-4 sm:px-6 bg-gradient-to-r from-navy to-slate2 text-center">
+    <h2 class="font-display text-3xl sm:text-4xl text-white reveal">Planning an event in Lagos or abroad?</h2>
+    <p class="text-white/80 mt-4 reveal">Share your date, venue, and vision — our team responds promptly by WhatsApp or email.</p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center reveal">
+      <a href="contact.html#book" class="bg-gold text-navy font-semibold px-8 py-4 rounded-full hover:bg-white transition">Request a Quote</a>
+      <a href="https://wa.me/2348031813348?text=Hello%20Stazy%20Concept%2C%20I%20would%20like%20to%20request%20a%20quote." target="_blank" rel="noopener" class="bg-[#25D366] text-white font-semibold px-8 py-4 rounded-full hover:opacity-90 transition"><i class="fa-brands fa-whatsapp mr-2" aria-hidden="true"></i>WhatsApp +234 803 181 3348</a>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-navy text-white/75 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid gap-10 md:grid-cols-3">
+    <div>
+      <p class="font-display text-2xl tracking-[0.18em] text-white">STAZY <span class="text-gold">CONCEPT</span></p>
+      <p class="mt-4 text-sm leading-relaxed">Registered November 2012. Global event decoration, destination weddings, birthdays, surprises, special effects, luxury rentals and corporate productions.</p>
+    </div>
+    <div>
+      <p class="text-gold uppercase tracking-widest text-xs mb-4">Quick Links</p>
+      <ul class="space-y-2 text-sm">
+        <li><a href="index.html" class="hover:text-gold">Home</a></li>
+        <li><a href="#services" class="hover:text-gold">Services</a></li>
+        <li><a href="gallery.html" class="hover:text-gold">Our Work</a></li>
+        <li><a href="contact.html" class="hover:text-gold">Contact &amp; Quote</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-gold uppercase tracking-widest text-xs mb-4">Reach Us Worldwide</p>
+      <ul class="space-y-2 text-sm">
+        <li><a href="tel:+2348031813348" class="hover:text-gold"><i class="fa-solid fa-phone mr-2 text-gold" aria-hidden="true"></i>+2348031813348 (Primary / WhatsApp)</a></li>
+        <li><a href="tel:+2348026266300" class="hover:text-gold"><i class="fa-solid fa-phone mr-2 text-gold" aria-hidden="true"></i>+2348026266300</a></li>
+        <li><a href="mailto:stazyconcept@gmail.com" class="hover:text-gold break-all"><i class="fa-solid fa-envelope mr-2 text-gold" aria-hidden="true"></i>stazyconcept@gmail.com</a></li>
+        <li><a href="mailto:stazyevent@gmail.com" class="hover:text-gold break-all"><i class="fa-solid fa-envelope mr-2 text-gold" aria-hidden="true"></i>stazyevent@gmail.com</a></li>
+        <li><i class="fa-solid fa-location-dot mr-2 text-gold" aria-hidden="true"></i>Ketu, Lagos, Nigeria · Serving Worldwide</li>
+      </ul>
+      <!-- Replace href values with your exact Instagram, TikTok, and Facebook profile URLs -->
+      <div class="flex gap-4 mt-5 text-xl">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Stazy Concept on Instagram" class="hover:text-gold"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="Stazy Concept on TikTok" class="hover:text-gold"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Stazy Concept on Facebook" class="hover:text-gold"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+        <a href="https://wa.me/2348031813348" target="_blank" rel="noopener" aria-label="Chat with Stazy Concept on WhatsApp" class="hover:text-gold"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+      </div>
     </div>
   </div>
-</section>
+  <p class="text-center text-xs mt-12 border-t border-white/10 pt-6">© 2026 Stazy Concept. All Rights Reserved. · stazyevents.dpdns.org</p>
+</footer>
 
-<!-- CTA -->
-<section class="py-20 px-4 sm:px-6 bg-gradient-to-r from-navy to-slate2 text-center">
-  <h2 class="font-display text-3xl sm:text-4xl text-white reveal">Planning something special?</h2>
-  <p class="text-white/70 mt-4 reveal">Let's bring your vision to life. Chat with us today.</p>
-  <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center reveal">
-    <a href="contact.html#book" class="bg-gold text-navy font-semibold px-8 py-4 rounded-full hover:bg-white transition">Get in Touch</a>
-    <a href="gallery.html" class="border border-white/60 text-white px-8 py-4 rounded-full hover:border-gold hover:text-gold transition">See Our Work</a>
-  </div>
-</section>
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/2348031813348?text=Hello%20Stazy%20Concept%2C%20I%27d%20like%20to%20make%20an%20event%20enquiry." target="_blank" rel="noopener"
+   class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white text-3xl flex items-center justify-center shadow-lg hover:scale-110 transition" aria-label="Chat with Stazy Concept on WhatsApp">
+  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</a>
 
-<div id="site-footer"></div>
 <script src="assets/site.js"></script>
-<script>
-const services = [
-  ["fa-ring", "Weddings & Celebrations", "Full-scale planning, luxury floral styling, lighting, stage backdrops and guest experience management."],
-  ["fa-cake-candles", "Birthdays & Parties", "Themed birthday setups, balloon art, dessert tables and photo backdrops for all ages."],
-  ["fa-gift", "Surprises & Proposals", "Romantic room decor, proposal setups and surprise packages planned discreetly to the last detail."],
-  ["fa-wand-magic-sparkles", "Special Effects", "Cold sparklers, dry-ice / low fog, confetti blasts, LED and mood lighting for unforgettable moments."],
-  ["fa-chair", "Event Rentals", "Chiavari chairs, tables, linens, centrepieces, backdrops, lighting and decor items for hire."],
-  ["fa-building-columns", "Corporate & Commercial", "Conferences, launches, lobbies and seasonal/festive installations with full venue and logistics management."]
-];
-document.getElementById("serviceGrid").innerHTML = services.map(([icon, t, d]) => `
-  <div class="reveal card-hover bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-gold group">
-    <div class="w-14 h-14 rounded-full bg-gold/15 text-gold flex items-center justify-center text-2xl group-hover:bg-gold group-hover:text-navy transition"><i class="fa-solid ${icon}"></i></div>
-    <h3 class="font-display text-2xl text-white mt-6">${t}</h3>
-    <p class="text-white/65 mt-3 text-sm leading-relaxed">${d}</p>
-  </div>`).join("");
-document.querySelectorAll("#serviceGrid .reveal").forEach(el => io.observe(el));
-</script>
 </body>
 </html>

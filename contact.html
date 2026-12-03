@@ -3,8 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact & Book | Stazy Events Lagos</title>
-<meta name="description" content="Get in touch with Stazy Events. Call or WhatsApp +2348026266300 / +2348031813348 or email stazyevent@gmail.com.">
+<title>Contact &amp; Request a Quote | Stazy Concept Global Events</title>
+<meta name="description" content="Book event styling, destination weddings, birthdays, surprise proposals, special effects, rentals or corporate production with Stazy Concept. Call or WhatsApp +234 803 181 3348 / +234 802 626 6300 or email stazyconcept@gmail.com.">
+<link rel="canonical" href="https://stazyevents.dpdns.org/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stazyevents.dpdns.org/contact.html">
+<meta property="og:title" content="Contact &amp; Request a Quote | Stazy Concept">
+<meta property="og:description" content="Serving Ketu, Lagos, all of Nigeria, and global event destinations. Chat on WhatsApp +234 803 181 3348 or request a quote online.">
+<meta property="og:image" content="https://stazyevents.dpdns.org/images/ballroom-setup.jpg">
 <meta name="theme-color" content="#0B132B">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>tailwind.config={theme:{extend:{colors:{navy:'#0B132B',gold:'#D4AF37',alabaster:'#F8F9FA',slate2:'#1E293B'},fontFamily:{display:['"Playfair Display"','serif'],sans:['"Plus Jakarta Sans"','sans-serif']}}}}</script>
@@ -13,93 +19,414 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body class="bg-alabaster text-slate2">
-<div id="site-header"></div>
 
-<section class="pt-32 pb-16 px-4 sm:px-6 bg-navy text-center">
-  <p class="text-gold uppercase tracking-[0.3em] text-xs">Get in Touch</p>
-  <h1 class="font-display text-4xl sm:text-6xl text-white mt-3">Let's Plan Your Event</h1>
-  <p class="text-white/70 mt-4 max-w-xl mx-auto">Tell us about your event and we'll get back to you quickly — usually the same day.</p>
-</section>
+<!-- NAVIGATION -->
+<nav aria-label="Primary" class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-navy/85 border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <a href="index.html" class="font-display text-lg sm:text-xl tracking-[0.18em] text-white shrink-0">STAZY <span class="text-gold">CONCEPT</span></a>
+    <div class="hidden md:flex items-center gap-7 text-sm">
+      <a href="index.html" class="text-white/85 hover:text-gold transition">Home</a>
+      <a href="index.html#services" class="text-white/85 hover:text-gold transition">Services</a>
+      <a href="gallery.html" class="text-white/85 hover:text-gold transition">Our Work</a>
+      <a href="contact.html" aria-current="page" class="text-gold font-semibold transition">Contact</a>
+      <a href="tel:+2348031813348" class="text-white/90 hover:text-gold transition whitespace-nowrap"><i class="fa-solid fa-phone text-gold mr-1.5" aria-hidden="true"></i>+234 803 181 3348</a>
+      <a href="contact.html#book" class="bg-gold text-navy font-semibold px-5 py-2 rounded-full hover:bg-white transition whitespace-nowrap">Request a Quote</a>
+    </div>
+    <button id="menuBtn" type="button" class="md:hidden text-white text-2xl p-2" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden bg-navy/95 border-t border-white/10 px-4 py-5 flex flex-col gap-4 text-base">
+    <a href="index.html" class="text-white/85 hover:text-gold">Home</a>
+    <a href="index.html#services" class="text-white/85 hover:text-gold">Services</a>
+    <a href="gallery.html" class="text-white/85 hover:text-gold">Our Work</a>
+    <a href="contact.html" aria-current="page" class="text-gold font-semibold">Contact</a>
+    <a href="tel:+2348031813348" class="text-white/90 hover:text-gold"><i class="fa-solid fa-phone text-gold mr-2" aria-hidden="true"></i>+234 803 181 3348</a>
+    <a href="https://wa.me/2348031813348" target="_blank" rel="noopener" class="text-[#25D366] font-semibold"><i class="fa-brands fa-whatsapp mr-2" aria-hidden="true"></i>WhatsApp Us</a>
+    <a href="contact.html#book" class="bg-gold text-navy font-semibold px-5 py-3 rounded-full text-center">Request a Quote</a>
+  </div>
+</nav>
 
-<section class="py-16 px-4 sm:px-6">
-  <div class="max-w-7xl mx-auto grid lg:grid-cols-5 gap-10">
-    <!-- Contact cards -->
-    <div class="lg:col-span-2 space-y-5" id="cards"></div>
+<main>
+  <section class="pt-32 pb-16 px-4 sm:px-6 bg-navy text-center">
+    <p class="text-gold uppercase tracking-[0.3em] text-xs">Get in Touch · 24/7 Client Support</p>
+    <h1 class="font-display text-4xl sm:text-6xl text-white mt-3">Let's Plan Your Event</h1>
+    <p class="text-white/80 mt-4 max-w-2xl mx-auto">Serving Ketu, Lagos, all across Nigeria, and global destination events. Reach us by phone, WhatsApp, or email — we respond promptly.</p>
+  </section>
 
-    <!-- Form -->
-    <form id="book" novalidate class="lg:col-span-3 bg-white rounded-2xl shadow-sm p-6 sm:p-10 scroll-mt-24">
-      <h2 class="font-display text-3xl text-navy">Book a Consultation</h2>
-      <div class="gold-line mt-4 mb-8"></div>
-      <div class="grid sm:grid-cols-2 gap-5">
-        <label class="block"><span class="text-sm font-semibold">Full Name *</span>
-          <input name="name" required class="mt-2 w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-gold"></label>
-        <label class="block"><span class="text-sm font-semibold">Email *</span>
-          <input name="email" type="email" required class="mt-2 w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-gold"></label>
-        <label class="block"><span class="text-sm font-semibold">Phone / WhatsApp *</span>
-          <input name="phone" type="tel" required placeholder="+234..." class="mt-2 w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-gold"></label>
-        <label class="block"><span class="text-sm font-semibold">Event Type *</span>
-          <select name="type" required class="mt-2 w-full border border-slate-300 rounded-lg px-4 py-3 bg-white focus:outline-none focus:border-gold">
-            <option value="">Select…</option><option>Wedding</option><option>Birthday / Party</option><option>Surprise / Proposal</option>
-            <option>Special Effects</option><option>Rentals Only</option><option>Corporate / Conference</option><option>Other</option>
-          </select></label>
-        <label class="block"><span class="text-sm font-semibold">Event Date</span>
-          <input name="date" type="date" class="mt-2 w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-gold"></label>
-        <label class="block"><span class="text-sm font-semibold">Venue / Location</span>
-          <input name="venue" class="mt-2 w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-gold"></label>
-        <label class="block sm:col-span-2"><span class="text-sm font-semibold">Tell us about your event</span>
-          <textarea name="brief" rows="4" placeholder="Guest count, theme, colours, budget…" class="mt-2 w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-gold"></textarea></label>
+  <section class="py-16 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-5 gap-10">
+      <!-- Contact cards (Static HTML so always visible) -->
+      <div class="lg:col-span-2 space-y-5">
+        <div class="bg-white rounded-2xl p-6 shadow-sm flex gap-4 items-start">
+          <div class="w-12 h-12 shrink-0 rounded-full bg-gold/15 text-gold flex items-center justify-center text-xl">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          </div>
+          <div>
+            <p class="font-semibold text-navy">Call Us</p>
+            <div class="text-sm text-slate2/80 mt-1 space-y-1.5">
+              <a class="block hover:text-gold font-semibold" href="tel:+2348031813348">+234 803 181 3348 (Primary Business &amp; WhatsApp)</a>
+              <a class="block hover:text-gold" href="tel:+2348026266300">+234 802 626 6300 (Secondary Line)</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-sm flex gap-4 items-start">
+          <div class="w-12 h-12 shrink-0 rounded-full bg-gold/15 text-gold flex items-center justify-center text-xl">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </div>
+          <div>
+            <p class="font-semibold text-navy">Email Us</p>
+            <div class="text-sm text-slate2/80 mt-1 space-y-1.5">
+              <a class="block hover:text-gold break-all font-semibold" href="mailto:stazyconcept@gmail.com">stazyconcept@gmail.com</a>
+              <a class="block hover:text-gold break-all" href="mailto:stazyevent@gmail.com">stazyevent@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-sm flex gap-4 items-start">
+          <div class="w-12 h-12 shrink-0 rounded-full bg-gold/15 text-gold flex items-center justify-center text-xl">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          </div>
+          <div>
+            <p class="font-semibold text-navy">Operations Base &amp; Global Coverage</p>
+            <p class="text-sm text-slate2/80 mt-1 leading-relaxed">Ketu, Lagos, Nigeria<br>Available nationwide across Nigeria &amp; for destination events worldwide (UK, Europe, North America, UAE &amp; Africa).</p>
+          </div>
+        </div>
+
+        <a href="https://wa.me/2348031813348?text=Hello%20Stazy%20Concept%2C%20I%27d%20like%20to%20discuss%20an%20event." target="_blank" rel="noopener"
+           class="flex items-center justify-center gap-3 bg-[#25D366] text-white font-semibold py-4 px-6 rounded-2xl hover:opacity-90 transition shadow-sm">
+          <i class="fa-brands fa-whatsapp text-2xl" aria-hidden="true"></i> Chat on WhatsApp (+234 803 181 3348)
+        </a>
       </div>
-      <p id="err" class="text-red-600 text-sm mt-4 hidden"></p>
-      <div class="flex flex-col sm:flex-row gap-4 mt-8">
-        <button type="submit" data-via="whatsapp" class="flex-1 bg-[#25D366] text-white font-semibold py-4 rounded-full hover:opacity-90"><i class="fa-brands fa-whatsapp mr-2"></i>Send via WhatsApp</button>
-        <button type="submit" data-via="email" class="flex-1 bg-navy text-white font-semibold py-4 rounded-full hover:bg-gold hover:text-navy transition"><i class="fa-solid fa-envelope mr-2"></i>Send via Email</button>
-      </div>
+
+      <!-- Global Consultation & Quote Form -->
+      <form id="book" novalidate aria-labelledby="formTitle" class="lg:col-span-3 bg-white rounded-2xl shadow-sm p-6 sm:p-10 scroll-mt-24">
+        <h2 id="formTitle" class="font-display text-3xl text-navy">Request a Quote or Consultation</h2>
+        <div class="gold-line mt-4 mb-8"></div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label for="fullName" class="block text-sm font-semibold text-navy">Full Name <span aria-hidden="true">*</span></label>
+            <input id="fullName" name="name" type="text" required autocomplete="name" enterkeyhint="next" data-error="name-error"
+                   class="form-control mt-2 w-full border border-slate-300 rounded-lg px-4 py-3 bg-white">
+            <div id="name-error" class="error-msg"><span role="img" aria-label="Error">⚠</span> Please enter your full name.</div>
+          </div>
+
+          <div>
+            <label for="email" class="block text-sm font-semibold text-navy">Email Address <span aria-hidden="true">*</span></label>
+            <span id="email-hint" class="block text-xs text-slate2/65 mt-1">Format: you@example.com</span>
+            <input id="email" name="email" type="email" required autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next"
+                   aria-describedby="email-hint" data-error="email-error"
+                   class="form-control mt-1.5 w-full border border-slate-300 rounded-lg px-4 py-3 bg-white">
+            <div id="email-error" class="error-msg"><span role="img" aria-label="Error">⚠</span> Enter an email address in the format you@example.com.</div>
+          </div>
+
+          <div>
+            <label for="phone" class="block text-sm font-semibold text-navy">Phone / WhatsApp <span aria-hidden="true">*</span></label>
+            <span id="phone-hint" class="block text-xs text-slate2/65 mt-1">Include country code (e.g. +234, +44, +1)</span>
+            <input id="phone" name="phone" type="tel" inputmode="tel" required minlength="8" autocomplete="tel" enterkeyhint="next"
+                   aria-describedby="phone-hint" data-error="phone-error"
+                   class="form-control mt-1.5 w-full border border-slate-300 rounded-lg px-4 py-3 bg-white">
+            <div id="phone-error" class="error-msg"><span role="img" aria-label="Error">⚠</span> Please enter a valid phone or WhatsApp number (at least 8 digits).</div>
+          </div>
+
+          <div>
+            <label for="eventType" class="block text-sm font-semibold text-navy">Event Type <span aria-hidden="true">*</span></label>
+            <span id="type-hint" class="block text-xs text-slate2/65 mt-1">Choose the primary service you need</span>
+            <select id="eventType" name="type" required data-error="type-error" aria-describedby="type-hint"
+                    class="form-control mt-1.5 w-full border border-slate-300 rounded-lg px-4 py-3 bg-white">
+              <option value="">Select a service…</option>
+              <option value="Wedding">Wedding</option>
+              <option value="Birthday / Party">Birthday / Party</option>
+              <option value="Surprise / Proposal">Surprise / Proposal</option>
+              <option value="Special Effects">Special Effects</option>
+              <option value="Rentals Only">Rentals Only</option>
+              <option value="Corporate / Conference">Corporate / Conference</option>
+              <option value="Other">Other</option>
+            </select>
+            <div id="type-error" class="error-msg"><span role="img" aria-label="Error">⚠</span> Please select an event type.</div>
+          </div>
+
+          <div>
+            <label for="region" class="block text-sm font-semibold text-navy">Event Region</label>
+            <select id="region" name="region" class="form-control mt-2 w-full border border-slate-300 rounded-lg px-4 py-3 bg-white">
+              <option value="Lagos, Nigeria">Lagos, Nigeria</option>
+              <option value="Nationwide Nigeria (Abuja / Other States)">Nationwide Nigeria (Abuja / Other States)</option>
+              <option value="United Kingdom / Europe">United Kingdom / Europe</option>
+              <option value="United States / Canada">United States / Canada</option>
+              <option value="UAE / Middle East">UAE / Middle East</option>
+              <option value="Other Global Destination">Other Global Destination</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="eventDate" class="block text-sm font-semibold text-navy">Event Date</label>
+            <input id="eventDate" name="date" type="date" class="form-control mt-2 w-full border border-slate-300 rounded-lg px-4 py-3 bg-white">
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="venue" class="block text-sm font-semibold text-navy">Venue / City &amp; Country</label>
+            <input id="venue" name="venue" type="text" autocomplete="street-address" enterkeyhint="next" placeholder="e.g. Victoria Island Lagos, or London UK"
+                   class="form-control mt-2 w-full border border-slate-300 rounded-lg px-4 py-3 bg-white">
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="brief" class="block text-sm font-semibold text-navy">Tell us about your event</label>
+            <span id="brief-hint" class="block text-xs text-slate2/65 mt-1">Share estimated guest count, theme, colours, or special requests</span>
+            <textarea id="brief" name="brief" rows="4" aria-describedby="brief-hint"
+                      class="form-control mt-1.5 w-full border border-slate-300 rounded-lg px-4 py-3 bg-white"></textarea>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4 mt-8">
+          <button type="submit" data-via="whatsapp" class="flex-1 min-h-[52px] bg-[#25D366] text-white font-semibold py-3.5 px-6 rounded-full hover:opacity-90 transition cursor-pointer">
+            <i class="fa-brands fa-whatsapp mr-2" aria-hidden="true"></i>Send via WhatsApp
+          </button>
+          <button type="submit" data-via="email" class="flex-1 min-h-[52px] bg-navy text-white font-semibold py-3.5 px-6 rounded-full hover:bg-gold hover:text-navy transition cursor-pointer">
+            <i class="fa-solid fa-envelope mr-2" aria-hidden="true"></i>Send via Email
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- Native Accessible Confirmation Dialog -->
+<dialog id="confirmDialog" closedby="any" aria-labelledby="confirmTitle" class="m-auto rounded-2xl p-0 max-w-md w-[calc(100%-2rem)] border-0 shadow-2xl">
+  <div class="bg-white rounded-2xl p-8 text-center">
+    <div class="w-16 h-16 mx-auto rounded-full bg-gold/20 text-gold text-3xl flex items-center justify-center">
+      <i class="fa-solid fa-check" aria-hidden="true"></i>
+    </div>
+    <h1 id="confirmTitle" class="font-display text-2xl text-navy mt-4">Enquiry Ready!</h1>
+    <p class="text-slate2/75 mt-2">Your enquiry has been prepared — please press <strong>Send</strong> in the WhatsApp or email window that opened. Our team will respond shortly.</p>
+    <form method="dialog" class="mt-6">
+      <button type="submit" autofocus class="bg-navy text-white px-8 py-3 rounded-full hover:bg-gold hover:text-navy transition font-semibold">Close</button>
     </form>
   </div>
-</section>
+</dialog>
 
-<!-- Confirmation modal -->
-<div id="modal" class="fixed inset-0 z-[60] bg-navy/80 hidden items-center justify-center p-4">
-  <div class="bg-white rounded-2xl p-8 max-w-md text-center">
-    <div class="w-16 h-16 mx-auto rounded-full bg-gold/20 text-gold text-3xl flex items-center justify-center"><i class="fa-solid fa-check"></i></div>
-    <h3 class="font-display text-2xl text-navy mt-4">Thank you!</h3>
-    <p class="text-slate2/70 mt-2">Your enquiry is ready — just press <b>send</b> in the app that opened. We'll respond shortly.</p>
-    <button onclick="modal.classList.add('hidden');modal.classList.remove('flex')" class="mt-6 bg-navy text-white px-8 py-3 rounded-full">Close</button>
+<!-- FOOTER -->
+<footer class="bg-navy text-white/75 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid gap-10 md:grid-cols-3">
+    <div>
+      <p class="font-display text-2xl tracking-[0.18em] text-white">STAZY <span class="text-gold">CONCEPT</span></p>
+      <p class="mt-4 text-sm leading-relaxed">Registered November 2012. Global event decoration, destination weddings, birthdays, surprises, special effects, luxury rentals and corporate productions.</p>
+    </div>
+    <div>
+      <p class="text-gold uppercase tracking-widest text-xs mb-4">Quick Links</p>
+      <ul class="space-y-2 text-sm">
+        <li><a href="index.html" class="hover:text-gold">Home</a></li>
+        <li><a href="index.html#services" class="hover:text-gold">Services</a></li>
+        <li><a href="gallery.html" class="hover:text-gold">Our Work</a></li>
+        <li><a href="contact.html" class="hover:text-gold">Contact &amp; Quote</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-gold uppercase tracking-widest text-xs mb-4">Reach Us Worldwide</p>
+      <ul class="space-y-2 text-sm">
+        <li><a href="tel:+2348031813348" class="hover:text-gold"><i class="fa-solid fa-phone mr-2 text-gold" aria-hidden="true"></i>+2348031813348 (Primary / WhatsApp)</a></li>
+        <li><a href="tel:+2348026266300" class="hover:text-gold"><i class="fa-solid fa-phone mr-2 text-gold" aria-hidden="true"></i>+2348026266300</a></li>
+        <li><a href="mailto:stazyconcept@gmail.com" class="hover:text-gold break-all"><i class="fa-solid fa-envelope mr-2 text-gold" aria-hidden="true"></i>stazyconcept@gmail.com</a></li>
+        <li><a href="mailto:stazyevent@gmail.com" class="hover:text-gold break-all"><i class="fa-solid fa-envelope mr-2 text-gold" aria-hidden="true"></i>stazyevent@gmail.com</a></li>
+        <li><i class="fa-solid fa-location-dot mr-2 text-gold" aria-hidden="true"></i>Ketu, Lagos, Nigeria · Serving Worldwide</li>
+      </ul>
+      <div class="flex gap-4 mt-5 text-xl">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Stazy Concept on Instagram" class="hover:text-gold"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="Stazy Concept on TikTok" class="hover:text-gold"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Stazy Concept on Facebook" class="hover:text-gold"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+        <a href="https://wa.me/2348031813348" target="_blank" rel="noopener" aria-label="Chat with Stazy Concept on WhatsApp" class="hover:text-gold"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+      </div>
+    </div>
   </div>
-</div>
+  <p class="text-center text-xs mt-12 border-t border-white/10 pt-6">© 2026 Stazy Concept. All Rights Reserved. · stazyevents.dpdns.org</p>
+</footer>
 
-<div id="site-footer"></div>
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/2348031813348?text=Hello%20Stazy%20Concept%2C%20I%27d%20like%20to%20make%20an%20event%20enquiry." target="_blank" rel="noopener"
+   class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white text-3xl flex items-center justify-center shadow-lg hover:scale-110 transition" aria-label="Chat with Stazy Concept on WhatsApp">
+  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</a>
+
 <script src="assets/site.js"></script>
 <script>
-const card = (icon, title, body) => `<div class="bg-white rounded-2xl p-6 shadow-sm flex gap-4 items-start">
-  <div class="w-12 h-12 shrink-0 rounded-full bg-gold/15 text-gold flex items-center justify-center text-xl"><i class="${icon}"></i></div>
-  <div><p class="font-semibold text-navy">${title}</p><div class="text-sm text-slate2/75 mt-1 space-y-1">${body}</div></div></div>`;
-cards.innerHTML =
-  card("fa-solid fa-phone", "Call Us", STAZY.phones.map(p => `<a class="block hover:text-gold" href="tel:${p}">${p}</a>`).join("")) +
-  card("fa-solid fa-envelope", "Email Us", STAZY.emails.map(e => `<a class="block hover:text-gold break-all" href="mailto:${e}">${e}</a>`).join("")) +
-  card("fa-solid fa-location-dot", "Location", STAZY.location + "<br>Available across Nigeria") +
-  `<a href="https://wa.me/${STAZY.whatsapp}" target="_blank" rel="noopener" class="flex items-center justify-center gap-3 bg-[#25D366] text-white font-semibold py-4 rounded-2xl hover:opacity-90"><i class="fa-brands fa-whatsapp text-2xl"></i> Chat with us on WhatsApp</a>`;
+const bookForm = document.getElementById("book");
+const confirmDialog = document.getElementById("confirmDialog");
+const eventTypeSelect = document.getElementById("eventType");
+
+// Pre-select service when arriving from a service card "Request a Quote" link
+const requestedService = new URLSearchParams(window.location.search).get("service");
+if (requestedService) {
+  const match = Array.from(eventTypeSelect.options).find((opt) => opt.value === requestedService);
+  if (match) eventTypeSelect.value = match.value;
+}
+
+// Accessible post-interaction validation + ARIA syncing
+const linkError = (el, shown) => {
+  const errorId = el.dataset.error;
+  if (!errorId) return;
+  const ids = (el.getAttribute("aria-describedby") || "").split(/\s+/).filter((id) => id && id !== errorId);
+  if (shown) ids.push(errorId);
+  if (ids.length) el.setAttribute("aria-describedby", ids.join(" "));
+  else el.removeAttribute("aria-describedby");
+};
+
+const announcer = document.createElement("div");
+announcer.setAttribute("aria-live", "polite");
+announcer.classList.add("visually-hidden");
+document.body.append(announcer);
+let announceTimer;
+let announcedField;
+
+const spokenText = (node) => {
+  const copy = node.cloneNode(true);
+  copy.querySelectorAll('[aria-hidden="true"]').forEach((n) => n.remove());
+  copy.querySelectorAll('[role="img"][aria-label]').forEach((n) => n.replaceWith(`${n.getAttribute("aria-label")}: `));
+  return copy.textContent.replace(/\s+/g, " ").trim();
+};
+
+const announceError = (el) => {
+  const error = document.getElementById(el.dataset.error);
+  if (!error) return;
+  const label = el.labels?.[0] ? `${spokenText(el.labels[0])}: ` : "";
+  clearTimeout(announceTimer);
+  announcer.textContent = "";
+  announcedField = el;
+  announceTimer = setTimeout(() => {
+    announcer.textContent = label + spokenText(error);
+  }, 500);
+};
+
+const supportsUserInvalid = CSS.supports("selector(:user-invalid)");
+const dirtyState = new WeakMap();
+const flagged = new WeakSet();
+const announced = new WeakSet();
+
+const isFieldInvalid = (el) => {
+  if (el.id === "phone") {
+    const digits = el.value.replace(/\D/g, "");
+    if (el.value.trim() && digits.length < 8) {
+      el.setCustomValidity("Please enter at least 8 digits including country code.");
+    } else {
+      el.setCustomValidity("");
+    }
+  }
+  return supportsUserInvalid ? el.matches(":user-invalid") : Boolean(dirtyState.get(el)?.hasBlurred && !el.validity.valid);
+};
+
+const syncAria = (el, announce = false) => {
+  if (!el.matches?.("input, select, textarea")) return;
+  const invalid = isFieldInvalid(el);
+  if (!supportsUserInvalid && dirtyState.get(el)?.hasBlurred) {
+    el.classList.toggle("user-invalid-fallback", !el.validity.valid);
+    el.classList.toggle("user-valid-fallback", el.validity.valid);
+  }
+  if (invalid) {
+    if (announce && !announced.has(el)) {
+      announceError(el);
+      announced.add(el);
+    }
+    el.setAttribute("aria-invalid", "true");
+    linkError(el, true);
+    flagged.add(el);
+  } else if (flagged.has(el) || el.getAttribute("aria-invalid") !== "true") {
+    el.setAttribute("aria-invalid", "false");
+    linkError(el, false);
+    flagged.delete(el);
+    announced.delete(el);
+    if (announcedField === el) {
+      clearTimeout(announceTimer);
+      announcer.textContent = "";
+    }
+  }
+};
+
+bookForm.querySelectorAll("input, select, textarea").forEach((el) => {
+  el.setAttribute("aria-invalid", "false");
+  el.addEventListener("blur", () => {
+    const state = dirtyState.get(el) || { hasInteracted: false, hasBlurred: false };
+    state.hasBlurred = true;
+    dirtyState.set(el, state);
+    syncAria(el, true);
+  });
+  el.addEventListener("input", () => {
+    const state = dirtyState.get(el) || { hasInteracted: false, hasBlurred: false };
+    state.hasInteracted = true;
+    dirtyState.set(el, state);
+    syncAria(el);
+  });
+  el.addEventListener("change", () => {
+    const state = dirtyState.get(el) || { hasInteracted: true, hasBlurred: true };
+    state.hasInteracted = true;
+    state.hasBlurred = true;
+    dirtyState.set(el, state);
+    syncAria(el, true);
+  });
+});
 
 let via = "whatsapp";
-book.querySelectorAll("button[data-via]").forEach(b => b.onclick = () => via = b.dataset.via);
-book.onsubmit = e => {
-  e.preventDefault();
-  const d = Object.fromEntries(new FormData(book));
-  const problems = [];
-  if (!d.name.trim()) problems.push("your name");
-  if (!/^\S+@\S+\.\S+$/.test(d.email)) problems.push("a valid email");
-  if (d.phone.replace(/\D/g, "").length < 10) problems.push("a valid phone/WhatsApp number");
-  if (!d.type) problems.push("the event type");
-  if (problems.length) { err.textContent = "Please enter " + problems.join(", ") + "."; err.classList.remove("hidden"); return; }
-  err.classList.add("hidden");
+bookForm.querySelectorAll("button[data-via]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    via = btn.dataset.via;
+  });
+});
 
-  const msg = `New Event Enquiry – Stazy Events\n\nName: ${d.name}\nEmail: ${d.email}\nPhone/WhatsApp: ${d.phone}\nEvent Type: ${d.type}\nDate: ${d.date || "-"}\nVenue: ${d.venue || "-"}\n\nBrief:\n${d.brief || "-"}`;
-  // FUTURE AUTOMATION: post `d` to a webhook here (e.g. Formspree, Make.com, Zapier, WhatsApp Cloud API) before/instead of opening the apps.
-  if (via === "whatsapp") window.open(`https://wa.me/${STAZY.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank");
-  else location.href = `mailto:${STAZY.emails.join(",")}?subject=${encodeURIComponent("Event Enquiry – " + d.type)}&body=${encodeURIComponent(msg)}`;
-  modal.classList.remove("hidden"); modal.classList.add("flex");
-  book.reset();
-};
+bookForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const controls = Array.from(bookForm.querySelectorAll("input, select, textarea"));
+  controls.forEach((el) => {
+    dirtyState.set(el, { hasInteracted: true, hasBlurred: true });
+    if (el.id === "phone" && el.value.trim() && el.value.replace(/\D/g, "").length < 8) {
+      el.setCustomValidity("Please enter at least 8 digits including country code.");
+    } else if (el.id === "phone") {
+      el.setCustomValidity("");
+    }
+  });
+
+  if (!bookForm.checkValidity()) {
+    const firstInvalid = controls.find((el) => !el.validity.valid);
+    controls.forEach((el) => {
+      if (!el.validity.valid) {
+        announced.add(el);
+        if (!supportsUserInvalid) el.classList.add("user-invalid-fallback");
+        el.setAttribute("aria-invalid", "true");
+        linkError(el, true);
+        flagged.add(el);
+      } else {
+        syncAria(el);
+      }
+    });
+    if (firstInvalid) firstInvalid.focus();
+    return;
+  }
+
+  const d = Object.fromEntries(new FormData(bookForm));
+  const msg =
+    `New Global Event Enquiry – ${STAZY.brandName}\n\n` +
+    `Name: ${d.name}\n` +
+    `Email: ${d.email}\n` +
+    `Phone/WhatsApp: ${d.phone}\n` +
+    `Event Type: ${d.type}\n` +
+    `Region: ${d.region}\n` +
+    `Date: ${d.date || "-"}\n` +
+    `Venue/City: ${d.venue || "-"}\n\n` +
+    `Brief:\n${d.brief || "-"}`;
+
+  if (via === "whatsapp") {
+    window.open(`https://wa.me/${STAZY.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+  } else {
+    window.location.href = `mailto:${STAZY.emails.join(",")}?subject=${encodeURIComponent("Event Enquiry – " + d.type)}&body=${encodeURIComponent(msg)}`;
+  }
+
+  confirmDialog.showModal();
+  bookForm.reset();
+  controls.forEach((el) => {
+    dirtyState.delete(el);
+    el.classList.remove("user-invalid-fallback", "user-valid-fallback");
+    el.setAttribute("aria-invalid", "false");
+    linkError(el, false);
+  });
+});
 </script>
 </body>
 </html>

@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "stazy-events.vercel.app"
+        }
+      ],
+      "destination": "https://stazyevents.dpdns.org/$1",
+      "permanent": true
+    }
+  ]
+}
